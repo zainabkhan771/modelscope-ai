@@ -1,8 +1,8 @@
-# ModelScope AI – Explainable Machine Learning Analytics Platform
+# DecisionTrace – Explainable Machine Learning Analytics Platform
 
 > **"Understand Every Prediction. Trust Every Decision."**
 
-ModelScope AI is a production-ready, fully functional end-to-end web application that enables users to train machine learning models and understand exactly why predictions were made through interactive Explainable AI (XAI) visualizations. By bridging the gap between high accuracy and transparency, it is perfect for industries like finance, healthcare, insurance, and risk analytics where trust is critical.
+DecisionTrace is a production-ready, fully functional end-to-end web application that enables users to train machine learning models and understand exactly why predictions were made through interactive Explainable AI (XAI) visualizations. By bridging the gap between high accuracy and transparency, it is perfect for industries like finance, healthcare, insurance, and risk analytics where trust is critical.
 
 ---
 

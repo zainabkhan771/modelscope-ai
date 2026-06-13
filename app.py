@@ -16,7 +16,7 @@ app = dash.Dash(
     suppress_callback_exceptions=True
 )
 
-app.title = "ModelScope AI - Explainable ML Analytics"
+app.title = "DecisionTrace - Explainable ML Analytics"
 
 CACHE_DIR = "c:\\MLModel\\.cache"
 MODELS_DIR = "c:\\MLModel\\models"
@@ -33,7 +33,7 @@ app.layout = html.Div([
         # Brand Header
         html.Div([
             html.I(className="fas fa-radar fa-lg text-indigo me-2", style={'color': '#6366f1'}),
-            html.Span("ModelScope AI", className="brand-logo")
+            html.Span("DecisionTrace", className="brand-logo")
         ], className="brand-container"),
         
         html.P("Understand Every Prediction. Trust Every Decision.", 
@@ -130,7 +130,7 @@ def export_global_metrics(n_clicks):
             
         # We can construct a clean summary JSON
         summary = {
-            "platform": "ModelScope AI - Explainable ML Platform",
+            "platform": "DecisionTrace - Explainable ML Platform",
             "problem_type": metadata["problem_type"],
             "target_column": metadata["target_column"],
             "features_count": len(metadata["feature_names_out"]),
