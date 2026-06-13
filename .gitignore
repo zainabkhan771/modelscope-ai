@@ -1,10 +1,28 @@
 .cache/
+
+# Model artifacts
 models/*.joblib
-models/*.txt
+models/*.pkl
+
+# Reports
 reports/
+
+# Python cache
 __pycache__/
 pages/__pycache__/
 utils/__pycache__/
+*.pyc
+
+# Virtual environments
+venv/
+.venv/
+
+# Environment variables
+.env
+.env.*
+
+# Jupyter notebooks
 .ipynb_checkpoints/
-*.csv
+
+# Excel exports
 *.xlsx
