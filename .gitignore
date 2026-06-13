@@ -1,0 +1,10 @@
+.cache/
+models/*.joblib
+models/*.txt
+reports/
+__pycache__/
+pages/__pycache__/
+utils/__pycache__/
+.ipynb_checkpoints/
+*.csv
+*.xlsx
